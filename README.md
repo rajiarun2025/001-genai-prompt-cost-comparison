@@ -1,5 +1,3 @@
-# 001-genai-prompt-cost-comparison
-
 This repository contains a small Jupyter notebook experiment that demonstrates how **prompt wording alone** can significantly impact token usage and cost when calling a GenAI API.
 
 ---
